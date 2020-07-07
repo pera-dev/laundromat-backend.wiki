@@ -1,4 +1,3 @@
-# Welcome to the Laundromat Backend Wiki
 
 This is backend service for the laundromat mobile application.
 
