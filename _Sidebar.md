@@ -1,0 +1,1 @@
+[ER Diagram](https://github.com/pera-dev/laundromat-backend/wiki#er-diagram)
