@@ -9,6 +9,7 @@ This is backend service for the laundromat mobile application.
 ![arch-img](https://raw.githubusercontent.com/pera-dev/laundromat-backend/master/doc/wiki/arch_diagram.png)
 
 # Class Diagram
+![clas-d](https://raw.githubusercontent.com/pera-dev/laundromat-backend/master/doc/wiki/class_diagram.png)
 
 # Use Case Diagram
 
