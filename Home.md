@@ -11,7 +11,7 @@ This is backend service for the laundromat mobile application.
 
 # Class Diagram
 ![clas-d](https://raw.githubusercontent.com/pera-dev/laundromat-backend/master/doc/wiki/class_diagram.png)
-![](Class Diagram(S15180).png)
+
 
 # Use Case Diagram
 
