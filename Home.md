@@ -14,7 +14,7 @@ This is backend service for the laundromat mobile application.
 
 
 # Use Case Diagram
-![usd](https://raw.githubusercontent.com/pera-dev/laundromat-backend/master/doc/wiki/use%20case%20diagram.png)
+![usd](https://raw.githubusercontent.com/pera-dev/laundromat-backend/master/doc/wiki/UseCaseDiagram_S16494.png)
 
 # Sequence diagram 
 
